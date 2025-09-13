@@ -1,0 +1,79 @@
+body{
+  margin: 0;
+  font-family: 'Segoe UI', 'sans-serif';
+}
+
+.hero{
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.hero h1{
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.cta{
+  background: #fff;
+  color: #111;
+  padding: 0.7rem 1.5rem;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.cta:hover{
+  background: #ddd;
+}
+
+.skills{
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.skills h2{
+  margin-bottom: 2rem;
+}
+
+.grid{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.card{
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  font-weight: 500;
+}
+
+.about{
+  padding: 3rem 2rem;
+  background: #eaeaea;
+  text-align: center;
+}
+
+footer{
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:600px){
+  .hero h1{
+    font-size: 2rem;
+  }
+  .grid{
+    flex-direction: column;
+    align-items: center;
+  }
+}
